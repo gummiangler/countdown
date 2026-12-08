@@ -13,10 +13,10 @@
     <div id="countdown-container">
         <p>Lade Countdown...</p>
     </div>
-    <img src="https://preview.redd.it/my-cousins-broken-table-tennis-rackets-collection-v0-08tff1bj27tz.jpg?width=640&crop=smart&auto=webp&s=008bdfa5c7c551addd1a2b8b0da2472031ef3b72">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZrtqHM1YwRX6YhsJYKlpbDrFeG1syoGQHnLdAD7MbzQ&s=10">
 
     <script>
-        const targetDate = new Date('2026-12-15T16:10:00').getTime();
+        const targetDate = new Date('2026-12-08T16:10:00').getTime();
 
         function updateCountdown() {
             const now = new Date().getTime();
@@ -25,7 +25,10 @@
             const container = document.getElementById('countdown-container');
 
             if (distance < 0) {
-                container.innerHTML = "<p><strong>Die letzte Tischtennisstunde ist bereits vorbei!</strong></p>";
+                container.innerHTML = `
+                    <p><strong>Die letzte Tischtennisstunde ist bereits vorbei 🎉🎉🎉🥳🥳</strong></p>
+                    <p><em>"Die fetten Jahre fangen an."</em></p>
+                    `;
                 return;
             }
 
